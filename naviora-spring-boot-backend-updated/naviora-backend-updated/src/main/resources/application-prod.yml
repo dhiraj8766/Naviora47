@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    url: ${NAVIORA_DB_URL}
+    username: ${NAVIORA_DB_USERNAME}
+    password: ${NAVIORA_DB_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  h2:
+    console:
+      enabled: false
